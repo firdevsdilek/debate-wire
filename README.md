@@ -1,5 +1,7 @@
 ## The Great Debate dApp – Burger vs Pizza on Stellar Testnet
 
+🔗 **Live Demo:** [debate-wire.vercel.app](https://debate-wire.vercel.app)
+
 The Great Debate is a retro‑brutalist, full‑stack Stellar dApp where users vote between **BURGER** and **PIZZA**.  
 Each vote is recorded **on Stellar Testnet** and mirrored to a simple backend API so the app can display aggregated results.
 
