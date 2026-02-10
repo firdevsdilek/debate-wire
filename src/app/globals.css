@@ -1,0 +1,193 @@
+/* Retro-Brutalist / 90s punk poster vibe */
+
+:root {
+  --bg: #f0f0f0;
+  --ink: #000000;
+  --paper: #ffffff;
+  --tabs: #ff2d2d;
+  --spaces: #1f6fff;
+  --muted: #2a2a2a;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+.brutalist-border {
+  border: 3px solid black;
+}
+
+.container {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.nav {
+  background: var(--paper);
+  border-bottom: 3px solid var(--ink);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.brand-title {
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.brand-sub {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.btn {
+  appearance: none;
+  background: var(--paper);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  padding: 10px 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  border-radius: 0;
+  transition: transform 90ms ease;
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+}
+
+.btn-accent-red {
+  background: var(--tabs);
+}
+
+.btn-accent-blue {
+  background: var(--spaces);
+  color: var(--paper);
+}
+
+.page {
+  padding: 22px 0 52px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+}
+
+.tag::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: 3px solid var(--ink);
+  background: #ffe94d;
+}
+
+.panel {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 900px) {
+  .panel {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+}
+
+.card {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-accent {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 14px;
+  border-right: 3px solid var(--ink);
+}
+
+.card-accent.red {
+  background: var(--tabs);
+}
+.card-accent.blue {
+  background: var(--spaces);
+}
+
+.card-inner {
+  padding-left: 14px;
+}
+
+.card-kicker {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+.card-title {
+  margin: 0 0 14px;
+  font-weight: 950;
+  font-size: clamp(42px, 6vw, 64px);
+  line-height: 0.92;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
